@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+ul,
+ol {
+  list-style-type: none;
+  padding-left: 0;
+  margin-block: 0;
+}
+
+a {
+  text-decoration-line: none;
+}
+
+.container {
+  width: 1240px;
+  padding-inline: 20px;
+  margin-inline: auto;
+}
+
+
+header {
+  padding-block: 20px;
+  background-color: #1e1e1e;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.header-from {
+  display: flex;
+  padding: 8px 14px;
+  border: 2px solid #fff;
+  border-radius: 5px;
+}
+
+.header-input {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+}
+
+.sign-up {
+  padding: 10px 20px;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  color: #fff;
+}
+
+
+.hero {
+  padding: 200px;
+  height: 630px;
+  background-image: url("./hero\ gm.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-title {
+  margin: 0, 0, 20px;
+  font-size: 50px;
+  color: #fff;
+}
+
+.hero-text {
+  margin: 0, 0, 30px;
+  font-size: 36px;
+  color: #fff;
+}
+
+.hero-link {
+  padding: 10px 20px;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  color: #fff;
+}
+
+
+.cards {
+  padding-block: 126px 50px;
+  background-color: #000;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 35px;
+  row-gap: 45px;
+  justify-content: center;
+}
+
+.card-item {
+  background-color: #1e1e1e;
+  border: 2px solid #fff;
+  padding: 10px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.card-flex {
+  padding-inline: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-oylik-narx {
+  padding: 5px;
+  border-radius: 5px;
+  width: max-content;
+  display: block;
+  margin: 20px;
+}
+
+
+.card-umumiy-narx {
+  display: inline-block;
+  margin: 20px;
+  color: #42A7C3;
+}
+
+
+footer {
+  background-color: #1e1e1e;
+  padding-block: 20px;
+}
+
+
+.footer-flex{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wrapper-footer-text{
+  width: 300px;
+  color: #fff;
+}
+
+.wrapper-footer-pay{
+  color: #fff;
+  
+}
